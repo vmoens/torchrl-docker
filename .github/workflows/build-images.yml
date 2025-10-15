@@ -111,9 +111,9 @@ jobs:
             cuda_short: 'cuda12.4'
             cu_version: 'cu124'
             python_version: '3.11'
-          # CPU testing
-          - cuda_version: '12.2.0'
-            cuda_short: 'cuda12.2'
+          # CPU testing (uses cuda12.4 base since CPU doesn't need actual CUDA)
+          - cuda_version: '12.4.0'
+            cuda_short: 'cuda12.4'
             cu_version: 'cpu'
             python_version: '3.9'
           # Old deps testing
