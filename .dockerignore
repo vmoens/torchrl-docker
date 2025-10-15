@@ -1,0 +1,9 @@
+# Don't copy unnecessary files into Docker context
+*.md
+!README.md
+build.sh
+test_image.sh
+.git
+.gitignore
+.github
+
