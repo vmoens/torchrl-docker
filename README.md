@@ -71,6 +71,11 @@ Only TorchRL itself needs to be installed (2-4 min).
 
 ## 🛠️ Building Locally
 
+### Prerequisites
+- Docker installed
+- GitHub token with `write:packages` scope ([setup guide](TOKEN_SETUP.md))
+
+### Build Commands
 ```bash
 # Build base image
 ./build.sh base --cuda-version 12.4.0 --python-version 3.11
@@ -78,9 +83,14 @@ Only TorchRL itself needs to be installed (2-4 min).
 # Build nightly image
 ./build.sh nightly --cuda-version 12.4.0 --python-version 3.11
 
+# Login to registry
+gh auth token | docker login ghcr.io -u YOUR_USERNAME --password-stdin
+
 # Build and push
 ./build.sh nightly --cuda-version 12.4.0 --python-version 3.11 --push
 ```
+
+See [TOKEN_SETUP.md](TOKEN_SETUP.md) for detailed authentication instructions.
 
 ## 🔄 Update Schedule
 
